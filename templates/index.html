@@ -1,0 +1,62 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<div class="bg-light border mx-3 p-2">
+    <p class="text-center fw-bold">Select Scheduling Method</p>
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="method" id="fcfs" checked>
+        <label class="form-check-label" for="fcfs">First Come First Served</label>
+    </div>
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="method" id="sjf">
+        <label class="form-check-label" for="sjf">Shortest Job First</label>
+    </div>
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="method" id="srtf">
+        <label class="form-check-label" for="srtf">Shortest Remaining Time First</label>
+    </div>
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="method" id="pr">
+        <label class="form-check-label" for="pr">Priority</label>
+    </div>
+    <div class="form-check">
+        <input class="form-check-input" type="radio" name="method" id="rr">
+        <label class="form-check-label" for="rr">Round Robin</label>
+    </div>
+</div>
+<div class="mx-3 p-2 mt-4">
+    <div class="container-fluid jobs">
+        <div class="row mb-2 header">
+            <div class="col text-center fw-bold">
+                Job Name
+            </div>
+            <div class="col text-center fw-bold">
+                Arrival Time
+            </div>
+            <div class="col text-center fw-bold">
+                Duration
+            </div>
+        </div>
+        <div class="row mb-2 job">
+            <div class="col name">
+                <input type="text" class="form-control" placeholder="Job name" value="P1">
+            </div>
+            <div class="col arrival">
+                <input type="number" class="form-control" placeholder="Arrival time" min="0" value="0" >
+            </div>
+            <div class="col duration">
+                <input type="number" class="form-control" placeholder="Duration" min="0" value="1">
+            </div>
+            <div class="col-1 d-flex">
+                <button type="button" class="btn btn-danger fw-bold ms-auto remove">X</button>
+            </div>
+        </div>
+
+    </div>
+    <button type="button" class="my-2 btn btn-primary fw-bold add">+</button>
+
+    <div class="container-fluid">
+        
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<div class="mx-3 p-2 mt-4">
+    <p class="text-center fw-bold">Round Robin</p>
+    <div class="d-flex justify-content-center align-item-center m-2">
+        <span class="mx-2 text-center">Time Quantum: </span><input type="number" name="time_quantum" id="time_quantum" placeholder="Time Quantum" min="1" value="1" >
+    </div>
+    <div class="container-fluid jobs">
+        <div class="row mb-2 header">
+            <div class="col text-center fw-bold">
+                Job Name
+            </div>
+            <div class="col text-center fw-bold">
+                Arrival Time
+            </div>
+            <div class="col text-center fw-bold">
+                Duration
+            </div>
+            <div class="col-1 text-center fw-bold">
+            </div>
+        </div>
+        <div class="row mb-2 job">
+            <div class="col name">
+                <input type="text" class="form-control" placeholder="Job name" value="P1">
+            </div>
+            <div class="col arrival">
+                <input type="number" class="form-control" placeholder="Arrival time" min="0" value="0" >
+            </div>
+            <div class="col duration">
+                <input type="number" class="form-control" placeholder="Duration" min="0" value="1">
+            </div>
+            <div class="col-1 d-flex">
+                <button type="button" class="btn btn-danger fw-bold ms-auto remove">X</button>
+            </div>
+        </div>
+
+    </div>
+    <button type="button" class="my-2 btn btn-primary fw-bold add">+</button>
+
+    <div class="container-fluid d-flex justify-content-center">
+        <button type="button" class="btn btn-success mb-1 calculate" id="rr">calculate</button>
+    </div>
+    <div class="container-fluid result">
+        
+    </div>
+</div>
+{% endblock %}
